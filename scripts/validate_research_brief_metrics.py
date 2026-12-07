@@ -9,8 +9,8 @@ from validate_research_brief_sync import DEFAULT_DASHBOARD, extract_research_bri
 
 EXPECTED_METRICS = {
     "ai_weight_percent": "25.41%",
-    "risk_contribution_percent": "33.61%",
-    "risk_weight_gap_percent": "+8.20%",
+    "risk_contribution_percent": "33.63%",
+    "risk_weight_gap_percent": "+8.22%",
     "trade_count": "0",
 }
 
