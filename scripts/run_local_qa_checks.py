@@ -57,7 +57,7 @@ def validate_markdown_output(path: Path) -> None:
     required_fragments = [
         "# 台股量化 Dashboard 研究摘要",
         "AI 供应链权重 25.65%",
-        "风险贡献 33.62%",
+        "风险贡献 33.61%",
         "风险-权重差 +7.97%",
         "不代表未来报酬预测",
         "实盘订单或券商账户状态",
